@@ -24,8 +24,8 @@ A web-based system for students to provide feedback about their teachers and rai
 
 ### Prerequisites
 - PHP 8.0 or higher
-- MySQL/MariaDB
-- Web Server (Apache/Nginx)
+- MySQL
+- Web Server (Apache)
 - Modern Web Browser (Chrome, Firefox, Safari)
 
 ### Installation Steps
@@ -92,12 +92,6 @@ A web-based system for students to provide feedback about their teachers and rai
 - Verify database connections
 - Clear browser cache after updates
 
-### Contributing
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a new Pull Request
 
 ## Directory Structure
 
@@ -111,23 +105,3 @@ studentFeedBack/
 ├── teacher/            # Teacher dashboard
 ├── requirements.txt    # Project dependencies
 └── README.md          # This file
-```
-
-## Security Notes
-
-- Always use HTTPS in production
-- Change default admin password
-- Regularly backup the database
-- Keep PHP and dependencies updated
-
-## Contributing
-
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a new Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
